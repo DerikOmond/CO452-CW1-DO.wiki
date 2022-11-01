@@ -9,3 +9,4 @@ App should be able to add, remove and display songs stored. An initial number of
 
 ## Errors
 assigning values in a loop or something like that requires variables to be instantiated outside the loop and before it.
+![Image of starting over](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/Program%20loop.png?raw=true)
