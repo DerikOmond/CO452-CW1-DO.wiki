@@ -82,13 +82,15 @@ a value that is not a valid integer.
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Extension - Songs already stored in the list can be opened on youtube.com through the console simply by specifying the title and artist. the program asks to play the song available, and if agreed, the user is redirected to youtube.com on their primary search engine. More specifically, the location of the song on Youtube. Not only can they play songs from the list provided, the user can also add songs to the list with a weblink (preferably Youtube music video) associated with the song object.
+1. Extension - Songs already stored in the list can be opened on youtube.com through the console simply by specifying the title and artist. the program asks to play the song available, and if agreed, the user is redirected to youtube.com on their primary search engine. More specifically, the location of the song on Youtube.com. Not only can they play songs from the list provided, the user can also add songs to the list with a weblink (preferably music video/audio form youtube.com) associated with the song object.
 
 2. Limitation - The user may find it tedious having to constantly find the web address to use for every new song added.
 
-3. Extension - Song attributes are loaded in a table in order to make use of console space more efficient. It allows more data to be shown without compromising space in the same way a list would.  
+3. Extension - Song attributes are loaded in a table in order to make use of console space more efficient. It allows more data to be shown without compromising space in the same way a list would. Some users may agree that finding information in such a way makes it more convenient to find the song and it's attributes. 
 
-4. Improvement, Extension or limitation
+4. Improvement - By spacing the lines of text from each other, it becomes easier to use the console compared to having text packed without the spaces in-between. The readability improves massively when each line is spaced or related lines are kept together.
 
-5. Improvement, Extension or limitation
+5. Limitation - Even though when selecting song to play or remove is not case sensitive, a single spelling mistake or punctuation mistake determines whether the program finds the specific song or not.
+
+6. Limitation - Duplicate attributes are not deleted all together. This would mean memory space would be taken by each individual duplicate song object.
 
