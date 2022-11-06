@@ -41,7 +41,8 @@ Any added songs are formatted in the same way as the original songs. This keeps 
 
 ### Delete Song
 Like adding songs, taking them away also requires the title and artist attributes in order to find the song in the list.
-![Removing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG.png)
+https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG1.png
+https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG2.png
 Again in a similar way, songs removed from the list will not affect the table. It will simply reduce in height due to missing song.
 
 ### Minimum Count (top songs)
