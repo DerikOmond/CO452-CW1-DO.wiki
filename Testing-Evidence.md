@@ -60,7 +60,7 @@ a value that is not a valid integer.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.youtube.com/ | Song added | Song added | Songs |
-| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.youtube.com/ | Error Message | Error Message(valid integer) + Return User to input | Error message will repeat with incorrect data input |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=abcd <br/>link=https://www.youtube.com/ | Error Message | Error Message(valid integer) + Return User to input | Error message will repeat with incorrect data input |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
