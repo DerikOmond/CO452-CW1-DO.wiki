@@ -66,16 +66,18 @@ a value that is not a valid integer.
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | title="Hop Out"<br/>artist="Ghetts" | Song removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | title="Hop Out"<br/>artist="Ghetts" | Song removed | Song removed | Working |
+| Remove Song | title="HoP OuT"<br/>artist="Ghetts" | Song removed | Song removed | Working |
+| Remove Song | title="Ho6 7ut"<br/>artist="Ghetts" | Song not removed | Song not removed | No confirmation of song being removed |
+| Remove Song | title="Hop Out"<br/>artist="Gh3tt5" | Song not removed | Song not removed | No confirmation of song being removed |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All | choice=1 | 13 Songs Printed |   |   |
+| Print Top Songs | minimum plays = 200,000,000 | 4 Songs Printed with views above or equal to 200,000,000 | 4 Songs Printed with views above or equal to 200,000,000  | Working  |
+| Print Top Songs | plays = 0 | 13 Songs Printed | 13 Songs Printed  | Working  |
+| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed | 0 Songs Printed  | Working  |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
