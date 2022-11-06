@@ -49,11 +49,12 @@ a value that is not a valid integer.
 | Menu Choice | choice = 1 | Print Songs Called | Print Songs Called | Working |
 | Menu Choice | choice = 2 | Add Song Called | Add Song called | Working |
 | Menu Choice | choice = 3 | Remove Song Called | Remove Song called | Working |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
+| Menu Choice | choice = 4 | Print Songs according to minimum views |  Print Songs according to minimum views called | Working |
+| Menu Choice | choice = 5 | Play Song | Play song Called | Working |
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = 0 | Menu Called | Menu Called | Return User to Menu |
+| Menu Choice | choice = 7 | Menu called | Menu Called | Return User to Menu |
+| Menu Choice | choice = "one" | Error Message (valid integer) | Error Message(valid integer) | Return user to Menu |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
