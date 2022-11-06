@@ -1,12 +1,11 @@
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment: Testing by Derick Omondi
 
 ## Introduction
-This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has your name at the top, and alter any of the content below.
-Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
+This wiki page is used to show testing evidence required for the first CO452 Assessment 2022.
+My name is at the top, and the content below shows how my console program works.
 
 ## Song List App
-This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
+This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played according to youtube.com or another streaming service like Spotify.
   
 ## Main Features
 The application has the following features:
