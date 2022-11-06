@@ -52,9 +52,9 @@ a value that is not a valid integer.
 | Menu Choice | choice = 4 | Print Songs according to minimum views |  Print Songs according to minimum views called | Working |
 | Menu Choice | choice = 5 | Play Song | Play song Called | Working |
 | Menu Choice | choice = 6 | Exit Program Called | Exit Program Called | Working |
-| Menu Choice | choice = 0 | Menu Called | Menu Called | Return User to Menu |
-| Menu Choice | choice = 7 | Menu called | Menu Called | Return User to Menu |
-| Menu Choice | choice = "one" | Error Message (valid integer) | Error Message(valid integer) | Return user to Menu |
+| Menu Choice | choice = 0 | Menu Called | Menu Called | Working |
+| Menu Choice | choice = 7 | Menu called | Menu Called | Working |
+| Menu Choice | choice = "one" | Return User to Menu | Error Message(valid integer) + Return User to Menu | Working |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
