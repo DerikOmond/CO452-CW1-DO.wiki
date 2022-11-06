@@ -21,18 +21,29 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
 ![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![Main Menu](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/MAIN%20MENU.png)
 
 ### Main Menu Print All Songs
 ![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![Printing all songs](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20SONGS.png)
 
 ### Add Song
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![Adding song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG.png)
 
 ### Delete Song
 ![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![Removing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG.png)
 
-### Print Top Songs
+### Minimum Count (top songs)
 ![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![Minimum play count](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20TOP%20SONGS.png)
+
+### Playing Music
+![Playing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PLAYING%20SONG.png)
+
+### Exit Program
+![Closing program](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/EXIT%20PROGRAM.png)
 
 ### Black Box Tests on Menu Choice
 
