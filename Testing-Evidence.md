@@ -59,7 +59,7 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.google.com/ | Song added | Song added | Songs |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
