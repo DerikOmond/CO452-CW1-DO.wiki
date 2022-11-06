@@ -17,26 +17,20 @@ The application has the following features:
 6. Exit program.
 
 ## Testing
-Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
 ![Main Menu](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/MAIN%20MENU.png)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
 ![Printing all songs](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20SONGS.png)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 ![Adding song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG.png)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
 ![Removing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG.png)
 
 ### Minimum Count (top songs)
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
 ![Minimum play count](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20TOP%20SONGS.png)
 
 ### Playing Music
@@ -52,9 +46,9 @@ a value that is not a valid integer.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
+| Menu Choice | choice = 1 | Print Songs Called | Print Songs Called | Working |
+| Menu Choice | choice = 2 | Add Song Called | Add Song called | Working |
+| Menu Choice | choice = 3 | Remove Song Called | Remove Song called | Working |
 | Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
 | Menu Choice | choice = 5 | Quit App | Quit App | ok |
 | Menu Choice | choice = 0 | Error Message | Error Message | and try again |
