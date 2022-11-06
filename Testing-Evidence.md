@@ -9,10 +9,12 @@ This is a basic console application that will emulate the main features of a mus
   
 ## Main Features
 The application has the following features:
-1. Add a new song to the list of songs
-2. Remove a new song from the list of songs
-3. Print a list of all the songs stored
-4. Print a list of songs over a given number of plays
+1. Print a table of available songs.
+2. Add a new song.
+3. Remove a listed song.
+4. Display songs according to a minimum view count.
+5. Play a listed song on youtube.com.
+6. Exit program.
 
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
