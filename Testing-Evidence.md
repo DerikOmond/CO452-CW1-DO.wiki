@@ -20,24 +20,40 @@ The application has the following features:
 
 ### Main Menu
 ![Main Menu](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/MAIN%20MENU.png)
+Table is displayed before options are given to give user the data before making a decision.
 
 ### Main Menu Print All Songs
 ![Printing all songs](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20SONGS.png)
+Songs are printed in the same format as when program begins, and every time print is called.
+
+Continue option is given with all routes, other than 'Exit' and 'Play song on youtube.com'.
 
 ### Add Song
+All songs require 4 pieces of information:
+1. Title
+2. Artist
+3. play count (More suitably from youtube.com)
+4. Link to song (provided by youtube.com)
 ![Adding song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG.png)
+Any added songs are formatted in the same way as the original songs. This keeps the table neat and consistent
 
 ### Delete Song
+Like adding songs, taking them away also requires the title and artist attributes in order to find the song in the list.
 ![Removing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/REMOVE%20SONG.png)
+Again in a similar way, songs removed from the list will not affect the table.
 
 ### Minimum Count (top songs)
 ![Minimum play count](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20TOP%20SONGS.png)
+Minimum is inclusive of user input value.
 
 ### Playing Music
+Like deleting songs, details of the specific songs are need to find and access the correct link.
 ![Playing song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PLAYING%20SONG.png)
+When song is selected, the program confirms if it is the correct song before opening the main search engine.
 
 ### Exit Program
 ![Closing program](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/EXIT%20PROGRAM.png)
+'Closing program...' indicates that the program is at a close and will not be able to be used unless restarted.
 
 ### Black Box Tests on Menu Choice
 
