@@ -67,40 +67,39 @@ a value that is not a valid integer.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Menu Choice | choice = 1 | Print Songs Called | Print Songs Called | Working |
-| Menu Choice | choice = 2 | Add Song Called | Add Song called | Working |
+| Menu Choice | choice = 2 | Add Song Called | Add Song Called | Working |
 | Menu Choice | choice = 3 | Remove Song Called | Remove Song called | Working |
-| Menu Choice | choice = 4 | Print Songs according to minimum views |  Print Songs according to minimum views called | Working |
+| Menu Choice | choice = 4 | Print Songs According to Minimum Views |  Print Songs According to Minimum Views Called | Working |
 | Menu Choice | choice = 5 | Play Song | Play song Called | Working |
 | Menu Choice | choice = 6 | Exit Program Called | Exit Program Called | Working |
 | Menu Choice | choice = 0 | Menu Called | Menu Called | Working |
 | Menu Choice | choice = 7 | Menu called | Menu Called | Working |
-| Menu Choice | choice = "one" | Return User to Menu | Error Message (invalid integer) + Return User to Menu | Working |
+| Menu Choice | choice = "one" | Return User to Menu | Error Message (Invalid Integer) + Return User to Menu | Working |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.youtube.com/ | Song added | Song added | Working |
-| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=abcd <br/>link=https://www.youtube.com/ | Error Message | Error Message (valid integer) + Return User to input | Error message will repeat with incorrect data input |
-| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://theuselessweb.com/ | Song added | Song added | Working (not strictly to youtube.com |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.youtube.com/ | Song Added | Song Added | Working |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=abcd <br/>link=https://www.youtube.com/ | Error Message | Error Message (Invalid Integer) + Return User to Input | Error Message Will Repeat With Incorrect Data Input |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://theuselessweb.com/ | Song Added | Song Added | Working (Not Strictly youtube.com |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | title="Hop Out"<br/>artist="Ghetts" | Song removed | Song removed | Working |
-| Remove Song | title="HoP OuT"<br/>artist="Ghetts" | Song removed | Song removed | Working |
-| Remove Song | title="Ho6 7ut"<br/>artist="Ghetts" | Song not removed | Song not removed | No confirmation of song being removed |
-| Remove Song | title="Hop Out"<br/>artist="Gh3tt5" | Song not removed | Song not removed | No confirmation of song being removed |
+| Remove Song | title="Hop Out"<br/>artist="Ghetts" | Song Removed | Song Removed | Working |
+| Remove Song | title="HoP OuT"<br/>artist="Ghetts" | Song Removed | Song Removed | Working |
+| Remove Song | title="Ho6 7ut"<br/>artist="Ghetts" | Song not Removed | Song not Removed | No Confirmation of Song Being Removed |
+| Remove Song | title="Hop Out"<br/>artist="Gh3tt5" | Song not Removed | Song not Removed | No Confirmation of Song Being Removed |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Print All | choice=1 | 13 Songs Printed |   |   |
-| Print Top Songs | minimum plays = 200,000,000 | 4 Songs Printed with views above or equal to 200,000,000 | 4 Songs Printed with views above or equal to 200,000,000  | Working  |
+| Print Top Songs | Minimum plays = 200,000,000 | 4 Songs Printed with views above or equal to 200,000,000 | 4 Songs printed with views above or equal to 200,000,000  | Working  |
 | Print Top Songs | plays = 0 | 13 Songs Printed | 13 Songs Printed  | Working  |
 | Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed | 0 Songs Printed  | Working  |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
 
 1. Extension - Songs already stored in the list can be opened on youtube.com through the console simply by specifying the title and artist. the program asks to play the song available, and if agreed, the user is redirected to youtube.com on their primary search engine. More specifically, the location of the song on Youtube.com. Not only can they play songs from the list provided, the user can also add songs to the list with a weblink (preferably music video/audio form youtube.com) associated with the song object.
 
