@@ -35,7 +35,8 @@ All songs require 4 pieces of information:
 3. play count (More suitably from youtube.com)
 4. Link to song (provided by youtube.com)
 
-![Adding song](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG.png)
+![Adding song1](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG1.png)
+![ADDING SONG2](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/ADDING%20SONG2.png)
 Any added songs are formatted in the same way as the original songs. This keeps the table neat and consistent
 
 ### Delete Song
