@@ -54,7 +54,7 @@ a value that is not a valid integer.
 | Menu Choice | choice = 6 | Exit Program Called | Exit Program Called | Working |
 | Menu Choice | choice = 0 | Menu Called | Menu Called | Working |
 | Menu Choice | choice = 7 | Menu called | Menu Called | Working |
-| Menu Choice | choice = "one" | Return User to Menu | Error Message(valid integer) + Return User to Menu | Working |
+| Menu Choice | choice = "one" | Return User to Menu | Error Message (invalid integer) + Return User to Menu | Working |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
@@ -82,9 +82,13 @@ a value that is not a valid integer.
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Extension - Songs already stored in the list can be opened on youtube.com through the console simply by specifying the title and artist. the program asks to play the song available, and if agreed, the user is redirected to youtube.com on their primary search engine. More specifically, the location of the song on Youtube. Not only can they play songs from the list provided, the user can also add songs to the list with a weblink (preferably Youtube music video) associated with the song object.
+
+2. Limitation - The user may find it tedious having to constantly find the web address to use for every new song added.
+
+3. Extension - Song attributes are loaded in a table in order to make use of console space more efficient. It allows more data to be shown without compromising space in the same way a list would.  
+
 4. Improvement, Extension or limitation
+
 5. Improvement, Extension or limitation
 
