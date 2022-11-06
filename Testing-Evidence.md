@@ -53,7 +53,7 @@ For example, 200 million plays also include 200 million plays.
 ### Playing Music
 Like deleting songs, details of the specific songs are need to find and access the correct link.
 ![Song Link](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PLAYING%20SONG1.png)
-When a song is found matching to the details input by the user, the program confirms if it is the correct song before opening the main search engine.
+When a song is found matching to the details input by the user, the program confirms if it is the correct song before using the link in the main search engine.
 
 ### Exit Program
 ![Closing program](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/EXIT%20PROGRAM.png)
