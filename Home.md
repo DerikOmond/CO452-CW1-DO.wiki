@@ -81,7 +81,7 @@ a value that is not a valid integer.
 |-------|-------|-----------------|---------------|---------|
 | Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://www.youtube.com/ | Song Added | Song Added | Working |
 | Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=abcd <br/>link=https://www.youtube.com/ | Error Message | Error Message (Invalid Integer) + Return User to Input | Error Message Will Repeat With Incorrect Data Input |
-| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://theuselessweb.com/ | Song Added | Song Added | Working (Not Strictly youtube.com |
+| Add Song | title="Title1"<br/>artist="Artist1"<br/>plays=1234567 <br/>link=https://theuselessweb.com/ | Song Added | Song Added | Working (Not Strictly youtube.com) |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
