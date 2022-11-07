@@ -99,6 +99,14 @@ a value that is not a valid integer.
 | Print Top Songs | plays = 0 | 13 Songs Printed | 13 Songs Printed  | Working  |
 | Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed | 0 Songs Printed  | Working  |
 
+### Black Box Tests on Playing Song
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Play Song | title="Hop Out"<br/>artist="Ghetts" | Song Link Opened | Song Link Opened | Working |
+| Remove Song | title="HoP OuT"<br/>artist="Ghetts" | Song Link Opened | Song Link Opened | Working |
+| Remove Song | title="Ho6 7ut"<br/>artist="Ghetts" | Song Link not Opened | Song Link not Opened | No Redirection to Link|
+| Remove Song | title="Hop Out"<br/>artist="Gh3tt5" | Song Link not Opened | Song not Removed | No Redirection to Link |
+
 ## Evaluation
 
 1. Extension - Songs already stored in the list can be opened on youtube.com through the console simply by specifying the title and artist. the program asks to play the song available, and if agreed, the user is redirected to youtube.com on their primary search engine. More specifically, the location of the song on Youtube.com. Not only can they play songs from the list provided, the user can also add songs to the list with a weblink (preferably music video/audio form youtube.com) associated with the song object.
