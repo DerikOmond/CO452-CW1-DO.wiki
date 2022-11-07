@@ -20,11 +20,11 @@ The application has the following features:
 
 ### Main Menu
 ![Main Menu](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/MAIN%20MENU.png)
-Table is displayed before options are given to give user the data before making a decision.
+Table is displayed before options are given in order to give the user the data before making a decision.
 
 ### Main Menu Print All Songs
 ![Printing all songs](https://github.com/DerikOmond/CO452-CW1-DO/blob/main/Images/PRINTING%20SONGS.png)
-Songs are printed in the same format as when program begins, and every time print is called.
+Songs are printed in the same format as when the program begins, and every time printing list is called.
 
 Continue option is given with all routes, other than 'Exit' and 'Play song on youtube.com'. This stops the need to restart the program in order to return to the main menu.
 
