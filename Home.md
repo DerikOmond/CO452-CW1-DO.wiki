@@ -105,7 +105,7 @@ a value that is not a valid integer.
 
 2. Limitation - The user may find it tedious having to constantly find the web address to use for every new song added.
 
-3. Extension - Song attributes are loaded in a table in order to make use of console space more efficient. It allows more data to be shown without compromising space in the same way a list would. Some users may agree that finding information in such a way makes it more convenient to find the song and it's attributes. 
+3. Extension - Song attributes are loaded in a table in order to make use of console space more efficient. It allows more data to be shown without compromising space in the same way a list would. Some users may agree that it is more convenient having all the attributes in rows that stacked one on top of the other. This could especially be seen when song number increases. 
 
 4. Improvement - By spacing the lines of text from each other, it becomes easier to use the console compared to having text packed without the spaces in-between. The readability improves massively when each line is spaced or related lines are kept together.
 
